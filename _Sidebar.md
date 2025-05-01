@@ -1,1 +1,2 @@
-[diagrama mermet](diagrama00)
+[Spa Diagram](diagrama00)
+[note diagram](digram01)
